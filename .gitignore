@@ -54,3 +54,6 @@ site/data/preturi-lunar/
 # retroactively because the bulk exports carry no quantities.
 site/data/*
 !site/data/preturi/
+
+# Local static staging output
+/cf-site/
